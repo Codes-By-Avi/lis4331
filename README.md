@@ -1,4 +1,4 @@
-# LIS4331 -  Advanced Mobile Application Developement
+# LIS4331 -  Advanced Mobile Application Development
 
 ## Avionne Elyse Douglas
 
@@ -6,8 +6,35 @@
 
 *Course Work Links:*
 
-1. [A1 README.md](a1/README.md "My A1 README.md file")
-    - Install something
-    - Install something
+1. [A1 README.md](A1/README.md "My A1 README.md file")
+    - JDK Installation
+    - Install Android Studio and create first mobile app
+    - Screenshots of installations
+    - Create bitbucket repo
+    - Git command descriptions
 
-2. [A2 README.md](a2/README.md "My A2 README.md file")
+
+2. [A2 README.md](A2/README.md "My A2 README.md file")
+    - 
+    - 
+
+3. [A3 README.md](A3/README.md "My A3 README.md file")
+    - 
+    - 
+
+4. [A4 README.md](A4/README.md "My A4 README.md file")
+    - 
+    - 
+
+5. [A5 README.md](A5/README.md "My A5 README.md file")
+    - 
+    - 
+
+6. [P1 README.md](P1/README.md "My P1 README.md file")
+    - 
+    - 
+
+7. [P2 README.md](P2/README.md "My P2 README.md file")
+    - 
+    - 
+
