@@ -34,4 +34,4 @@
 ![JDK Installation Screenshot](img/JDK.png)
 
 *Screenshot of Android Studio - My First App*
-![First Android App Screenshot(img/myfirstapp.png)
+![First Android App Screenshot](img/myfirstapp.png)
