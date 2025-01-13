@@ -35,5 +35,5 @@
 
 | *Screenshot of Android Studio - My First App*: | *Android Studio - Contacts App*: |
 |---|---|
-| ![Android Studio First App Screenshot](img/myfirstapp.png) | <img src="img/contactcardgif.gif" width="500"/> |
+| ![Android Studio First App Screenshot](img/myfirstapp.png) | <img src="img/contactcardgif.gif" width="800"/> |
 
