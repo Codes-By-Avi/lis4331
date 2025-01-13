@@ -33,7 +33,6 @@
 *Screenshot of running java Hello*:
 ![JDK Installation Screenshot](img/JDK.png)
 
-| *Screenshot of Android Studio - My First App*: | *Android Studio - Contacts App*: |
+|*Screenshot of Android Studio - My First App*: | *Android Studio - Contacts App*:|
 |---|---|
-| ![Android Studio First App Screenshot](img/myfirstapp.png) | <img src="img/contactcardgif.gif" width="800"/> |
-
+|![Android Studio First App Screenshot](img/myfirstapp.png) | ![Android Studio Contacts App Gif](img/conapp.gif)|
