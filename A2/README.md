@@ -2,20 +2,21 @@
 
 ## Avionne Elyse Douglas
 
-### Assignment # Requirements:
+### Assignment #2 Requirements:
 
-*Sub-Heading:*
 
-1. Ordered-list items
-2. 
-3. 
+1. Create Split the Bill app on Android Studio
+2. Screenshot of populated & unpopulated user interface
+3. Skillsets 1-3
+3. Chapter Questions
+
 
 #### README.md file should include the following items:
 
-* Bullet-list items
-* 
-* 
-* 
+* Screenshots of running Android Studio - Split the Bill App
+* Screenshots of skill sets 1-3
+* Course title, name, assignment requirements, as per A1.
+* Screenshot of skillsets 1-3
 
 
 

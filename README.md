@@ -15,8 +15,10 @@
 
 
 2. [A2 README.md](A2/README.md "My A2 README.md file")
-    - 
-    - 
+    - Create Split the Bill app on Android Studio
+    - Screenshots of running Android Studio split bill app
+    - Chapter Questions
+    - Skillsets 1-3
 
 3. [A3 README.md](A3/README.md "My A3 README.md file")
     - 
