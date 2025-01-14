@@ -19,6 +19,11 @@
 * Screenshot of skillsets 1-3
 
 
-
-
 #### Assignment Screenshots:
+
+| Unpopulated User Interface      | Populated User Interface |
+| ----------- | ----------- |
+| ![split the bill unpop screenshot](img/unpop.png)      | ![split the bill pop screenshot](img/pop.png)       
+
+*Gif of Split the Bill App (scrollable)*:
+![Gif of scrollable app](img/test.png)
