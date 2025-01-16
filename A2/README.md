@@ -25,5 +25,6 @@
 | ----------- | ----------- |
 | ![split the bill unpop screenshot](img/unpop.png)      | ![split the bill pop screenshot](img/pop.png)       
 
-*Gif of Split the Bill App (scrollable)*:
-![Gif of scrollable app](img/test.png)
+
+*Horizontal Gif of Tip Calculator (Scrollable)*:
+![Gif of scrollable app](img/horizgif.png)
