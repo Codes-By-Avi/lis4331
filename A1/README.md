@@ -4,12 +4,13 @@
 
 ### Assignment #1 Requirements:
 
-*four parts*
+*Five parts*
 
 1. Distributed Version Control with Git and Bitbucket
 2. Development Installations
 3. Assignment screenshots
 4. Git descriptions
+5. Chapter 1,2 Questions
 
 #### README.md file should include the following items:
 
