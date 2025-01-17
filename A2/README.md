@@ -27,4 +27,4 @@
 
 
 *Horizontal Gif of Tip Calculator (Scrollable)*:
-![Gif of scrollable app](img/horizgif.png)
+![Gif of scrollable app](img/horizgif.gif)
