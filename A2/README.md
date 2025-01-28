@@ -33,4 +33,4 @@
 | Screenshot of SkillSet 1      | Screenshot of Skillset 2 | Screenshot of Skillset 3|
 | ----------- | ----------- | ----------- |
 | ![A2 skillset 1 screenshot](img/ss1.png)      | ![A2 skillset 2 screenshot](img/ss2.png)       | ![A2 skillset 3 screenshot](img/ss3.png)       |
-|[Skillset 1 Code Link](https://bitbucket.org/avidoug "Skillset 1") | [Skillset 2 Code Link](https://bitbucket.org/avidoug "Skillset 2") | [Skillset 3 Code Link](https://bitbucket.org/avidoug "Skillset 3")|
+|[Skillset 1 Code Link](https://bitbucket.org/avidoug/lis4331/src/master/Skillsets/ss1_non-oop-circle/Methods.java "Skillset 1") | [Skillset 2 Code Link](https://bitbucket.org/avidoug "Skillset 2") | [Skillset 3 Code Link](https://bitbucket.org/avidoug "Skillset 3")|
