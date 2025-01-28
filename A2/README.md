@@ -28,3 +28,9 @@
 
 *Horizontal Gif of Tip Calculator (Scrollable)*:
 ![Gif of scrollable app](img/horizgif.gif)
+
+#### Skillsets:
+| Screenshot of SkillSet 1      | Screenshot of Skillset 2 | Screenshot of Skillset 3|
+| ----------- | ----------- | ----------- |
+| ![A2 skillset 1 screenshot](img/ss1.png)      | ![A2 skillset 2 screenshot](img/ss2.png)       | ![A2 skillset 3 screenshot](img/ss3.png)       |
+|[Skillset 1 Code Link](https://bitbucket.org/avidoug/4331/src/747e36c9061e6cf12d81efb88f8cf8873e8e57ac/Skillsets/SS1_EvenOrOdd/ "Skillset 1") | [Skillset 2 Code Link](https://bitbucket.org/avidoug/lis4381/src/747e36c9061e6cf12d81efb88f8cf8873e8e57ac/Skillsets/SS2_LargestNumbers/ "Skillset 2") | [Skillset 3 Code Link](https://bitbucket.org/avidoug/lis4381/src/747e36c9061e6cf12d81efb88f8cf8873e8e57ac/Skillsets/SS3_Arrays%26Loops/ "Skillset 3")|
