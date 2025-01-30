@@ -26,8 +26,11 @@
 | ![split the bill unpop screenshot](img/unpop.png)      | ![split the bill pop screenshot](img/pop.png)       
 
 
-*Horizontal Gif of Tip Calculator (Scrollable)*:
-![Gif of scrollable app](img/horizgif.gif)
+
+| Vertical Gif of Tip Calculator     | Horizontal Gif of Tip Calculator |
+| ----------- | ----------- |
+| ![Gif of scrollable app](img/vertgif.gif)    | ![Gif of scrollable app](img/horizgif.gif)
+
 
 #### Skillsets:
 | Screenshot of SkillSet 1      | Screenshot of Skillset 2 | Screenshot of Skillset 3|
