@@ -4,11 +4,12 @@
 
 ### Assignment #2 Requirements:
 
+*Four Parts:*
 
 1. Create Split the Bill app on Android Studio
 2. Screenshot of populated & unpopulated user interface
-3. Skillsets 1-3
-3. Chapter Questions
+3. Skillsets 1-3 W/ screenshots
+4. Chapter Questions
 
 
 #### README.md file should include the following items:
@@ -30,12 +31,6 @@
 | Vertical Gif of Tip Calculator     | Horizontal Gif of Tip Calculator |
 | ----------- | ----------- |
 | ![Gif of scrollable app](img/vertgif.gif)    | ![Gif of scrollable app](img/horizgif.gif)
-
-
-#### Skillsets:
-| SkillSet 1      | Skillset 2 | Skillset 3|
-| ----------- | ----------- | ----------- |
-| ![A2 skillset 1 screenshot](img/ss1.png)      | ![A2 skillset 2 screenshot](img/ss2.png)       | ![A2 skillset 3 screenshot](img/ss3.png)       |
 
 
 #### Skillsets:
