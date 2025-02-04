@@ -21,8 +21,13 @@
     - Skillsets 1-3
 
 3. [A3 README.md](A3/README.md "My A3 README.md file")
-    - 
-    - 
+  - Create Convert Currency app on Android Studio and provide screenshots of:
+        * application’s splash screen
+        * application’s unpopulated user interface
+        *  application’s toast notification
+        *  application’s converted currency user interface
+    - Screenshots of skill sets 4-6
+    - Chapter Questions
 
 4. [A4 README.md](A4/README.md "My A4 README.md file")
     - 
