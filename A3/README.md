@@ -4,11 +4,12 @@
 
 ### Assignment #3 Requirements:
 
-*Three Parts:*
+*Four Parts:*
 
 1. Create Currency Converter app on Android Studio
-2. Chapter 5 and 6 Questions
-3. Skill sets 4-6
+2. Provide screenshots of unpopulated and populated UI
+3. Chapter 5 and 6 Questions
+4. Skill sets 4-6
 
 #### README.md file should include the following items:
 
@@ -22,11 +23,6 @@
 
 #### Assignment Screenshots:
 
-| *Gif of Currency Converter App:* |
-| :-------------:|
-| ![Currency Converter App Gif](img/CCapp.gif) |
-
-
 | *Splash Screen*: | *Unpopulated UI*: |
 | :-------------: | :-------------: |
 |  ![Currency Converter app splash screen](img/CCsplash.png) | ![Currency Converter app home](img/CCunpop.png) |
@@ -35,7 +31,24 @@
 | :-------------: | :-------------: |
 | ![Interest invalid](img/CCtoast.png) | ![Interest invalid](img/CCui.png) |
 
+| *Gif of Currency Converter App:* |
+| :-------------:|
+| ![Currency Converter App Gif](img/CCapp.gif) |
+
 
 #### Skillsets:
 
+ |*Skillset 4*|
+|---|
+|![Skill Set 4 Screenshot](img/ss4.png)|
+
+|*Skillset 5 GUI*| | |
+--- | --- | ---
+| ![Skill Set 5 Screenshot](img/ss5_1.png) | ![Skill Set 5 Screenshot](img/ss5_2.png) | ![Skill Set 5 Screenshot](img/ss5_3.png) | 
+| ![Skill Set 5 Screenshot](img/ss5_4.png) | ![Skill Set 5 Screenshot](img/ss5_5.png) |
+
+|*Skillset 6 GUI*| | |
+--- | --- | ---
+| ![Skill Set 6 Screenshot](img/ss6_1.png) | ![Skill Set 6 Screenshot](img/ss6_2.png) | ![Skill Set 6 Screenshot](img/ss6_3.png) |
+| ![Skill Set 6 Screenshot](img/ss6_4.png) | ![Skill Set 6 Screenshot](img/ss6_5.png) | ![Skill Set 6 Screenshot](img/ss6_6.png) |
 
