@@ -31,24 +31,12 @@
 | :-------------: | :-------------: |
 | ![Interest invalid](img/CCtoast.png) | ![Interest invalid](img/CCui.png) |
 
-| *Gif of Currency Converter App:* |
-| :-------------:|
-| ![Currency Converter App Gif](img/CCapp.gif) |
+
+| *Gif of Currency Converter App*: | *Gif of Currency Converter App (horizontal)*: |
+| :-------------: | :-------------: |
+| ![Currency Converter App Gif](img/CCapp.gif) | ![Currency Converter App Gif](img/CCapph.gif) |
 
 
 #### Skillsets:
 
- |*Skillset 4*|
-|---|
-|![Skill Set 4 Screenshot](img/ss4.png)|
-
-|*Skillset 5 GUI*| | |
---- | --- | ---
-| ![Skill Set 5 Screenshot](img/ss5_1.png) | ![Skill Set 5 Screenshot](img/ss5_2.png) | ![Skill Set 5 Screenshot](img/ss5_3.png) | 
-| ![Skill Set 5 Screenshot](img/ss5_4.png) | ![Skill Set 5 Screenshot](img/ss5_5.png) |
-
-|*Skillset 6 GUI*| | |
---- | --- | ---
-| ![Skill Set 6 Screenshot](img/ss6_1.png) | ![Skill Set 6 Screenshot](img/ss6_2.png) | ![Skill Set 6 Screenshot](img/ss6_3.png) |
-| ![Skill Set 6 Screenshot](img/ss6_4.png) | ![Skill Set 6 Screenshot](img/ss6_5.png) | ![Skill Set 6 Screenshot](img/ss6_6.png) |
-
+ 
