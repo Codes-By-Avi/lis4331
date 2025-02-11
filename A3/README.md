@@ -38,3 +38,8 @@
 
 
 #### Skillsets:
+
+|*Skillset 4*|
+|---|
+|![Skill Set 4 Screenshot](img/ss4.png)|
+
