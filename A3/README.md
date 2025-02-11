@@ -48,7 +48,9 @@
 | ![Skill Set 5 Screenshot](img/ss5_1.png) | ![Skill Set 5 Screenshot](img/ss5_2.png) | ![Skill Set 5 Screenshot](img/ss5_3.png) | 
 | ![Skill Set 5 Screenshot](img/ss5_4.png) | ![Skill Set 5 Screenshot](img/ss5_5.png) | ![Skill Set 5 Screenshot](img/ss5_6.png) |
 
-| *Skillset 6* | | | | |
-|---------------|---|---|---|---|
-| ![Skill Set 6 Screenshot](img/ss6_1.png) | ![Skill Set 6 Screenshot](img/ss6_2.png) | ![Skill Set 6 Screenshot](img/ss6_3.png) | ![Skill Set 6 Screenshot](img/ss6_4.png) | ![Skill Set 6 Screenshot](img/ss6_5.png) |
-| ![Skill Set 6 Screenshot](img/ss6_6.png) | ![Skill Set 6 Screenshot](img/ss6_7.png) | ![Skill Set 6 Screenshot](img/ss6_8.png) | ![Skill Set 6 Screenshot](img/ss6_9.png) | ![Skill Set 6 Screenshot](img/ss6_10.png) |
+| *Skillset 6* | | |
+|---------------|---|---|
+| ![Skill Set 6 Screenshot](img/ss6_1.png) | ![Skill Set 6 Screenshot](img/ss6_2.png) | ![Skill Set 6 Screenshot](img/ss6_3.png) |
+| ![Skill Set 6 Screenshot](img/ss6_4.png) | ![Skill Set 6 Screenshot](img/ss6_5.png) | ![Skill Set 6 Screenshot](img/ss6_6.png) |
+| ![Skill Set 6 Screenshot](img/ss6_7.png) | ![Skill Set 6 Screenshot](img/ss6_8.png) | ![Skill Set 6 Screenshot](img/ss6_9.png) |
+| ![Skill Set 6 Screenshot](img/ss6_10.png) | | |
