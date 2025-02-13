@@ -43,12 +43,12 @@
 |---|
 |![Skill Set 4 Screenshot](img/ss4.png)|
 
-|*Skillset 5*| | |
+|*[Skillset 5 Code Link](https://bitbucket.org/avidoug/lis4331/src/master/Skillsets/ss5_even_or_odd_gui/Main.java)*| | |
 --- | --- | ---
 | ![Skill Set 5 Screenshot](img/ss5_1.png) | ![Skill Set 5 Screenshot](img/ss5_2.png) | ![Skill Set 5 Screenshot](img/ss5_3.png) | 
 | ![Skill Set 5 Screenshot](img/ss5_4.png) | ![Skill Set 5 Screenshot](img/ss5_5.png) | ![Skill Set 5 Screenshot](img/ss5_6.png) |
 
-| *Skillset 6* | | |
+| *[Skillset 6](https://bitbucket.org/avidoug/lis4331/src/master/Skillsets/ss6_paint_calculator_gui/Main.java)* | | |
 |---------------|---|---|
 | ![Skill Set 6 Screenshot](img/ss6_1.png) | ![Skill Set 6 Screenshot](img/ss6_2.png) | ![Skill Set 6 Screenshot](img/ss6_3.png) |
 | ![Skill Set 6 Screenshot](img/ss6_4.png) | ![Skill Set 6 Screenshot](img/ss6_5.png) | ![Skill Set 6 Screenshot](img/ss6_6.png) |
