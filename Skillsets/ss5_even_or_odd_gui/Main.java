@@ -17,7 +17,7 @@ abstract class Gui {
         // Repeat asking for input until the user enters a valid integer
         while (!validInput) {
             // Prompt the user for an integer (only once per loop)
-            input = JOptionPane.showInputDialog(frame, "Please enter an integer:", "Input Integer", JOptionPane.PLAIN_MESSAGE);
+            input = JOptionPane.showInputDialog(frame, "Please enter an integer:", "Number Dialog Test", JOptionPane.PLAIN_MESSAGE);
 
             // Check if the user pressed Cancel or closed the dialog
             if (input == null) {
