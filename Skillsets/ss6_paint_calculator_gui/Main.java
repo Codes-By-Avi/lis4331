@@ -12,7 +12,7 @@ abstract class PaintCalc implements ActionListener {
         DecimalFormat moneyFormat = new DecimalFormat("$#,###,##0.00");
         DecimalFormat numberFormat = new DecimalFormat("#,###,##0.00");
 
-        JOptionPane.showMessageDialog(null, "Program uses Java GUI message and input dialogs.\nProgram determines paint cost per room \nFor paint area simplicity: use length X height X 2 + width X height\nFormat numbers as per below\nProgram performs data validation");
+        JOptionPane.showMessageDialog(null, "Program uses Java GUI message and input dialogs.\nProgram determines paint cost per room \nFor paint area simplicity: use length X height X 2 + width X height\nFormat numbers as per below\nProgram performs data validation.\n\nDeveloped by: Avionne E Douglas");
 
         // Handle Paint Cost input
         paintCostString = JOptionPane.showInputDialog(null, "Paint price per gallon:", "Paint Cost Calculator", JOptionPane.INFORMATION_MESSAGE);
