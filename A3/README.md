@@ -39,7 +39,7 @@
 
 #### Skillsets:
 
-|*Skillset 4*|
+|*[Skillset 4 Code Link](https://bitbucket.org/avidoug/lis4331/src/master/Skillsets/ss4_java_time_conversion/Methods.java)*|
 |---|
 |![Skill Set 4 Screenshot](img/ss4.png)|
 
