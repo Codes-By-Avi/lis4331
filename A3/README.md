@@ -18,7 +18,7 @@
 * Screenshot of running application’s unpopulated user interface;
 * Screenshot of running application’s toast notification;
 * Screenshot of running application’s converted currency user interface
-* Screenshots of skill sets 4-6
+* Screenshots of skill sets 4,5,6
 
 
 #### Assignment Screenshots:
