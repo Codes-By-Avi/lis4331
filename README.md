@@ -39,8 +39,16 @@
     - 
 
 6. [P1 README.md](P1/README.md "My P1 README.md file")
-    - 
-    - 
+     - Create a Music App on Android Studio
+        * Add background color/image
+        * Create/display launcher icon
+        * Include artist names and media
+    - Screenshots of running Android Studio - Music App
+        * Splash screen
+        * Follow-up screen
+        * Play and pause UI
+    - Screenshots of skill sets 7-9
+    - Chapters 7 & 8 Questions
 
 7. [P2 README.md](P2/README.md "My P2 README.md file")
     - 

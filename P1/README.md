@@ -4,24 +4,33 @@
 
 ### Project #1 Requirements:
 
-*Sub-Heading:*
+*Three Parts:*
 
-1. Ordered-list items
-2. 
-3. 
+1. Create Music App on Android Studio
+    - Add background color/image
+    - Create/display launcher icon
+    - Inlcude artist names and media
+    - Inlcude splash screen
+2. Chapter Questions
+3. Skill sets 7-9
+
 
 #### README.md file should include the following items:
 
-* Bullet-list items
-* 
-* 
-* 
-
+* Course title, name, assignment requirements, as per A1.
+* Screenshots of running Android Studio - Music App
+    - Splash screen
+    - Follow-up screen
+    - Play and pause UI
+* Screenshots of skill sets 7-9
 
 
 
 #### Assignment Screenshots:
 
+| *My Music App Splash Screen*:      | *Music App Follow-Up Screen*:    | *Playing UI*:	| *Paused UI*:	|
+| :------------- | :-----------: | :-----------: | :-----------: |
+|  ![music app splash screen](img/p1_1.png) | ![music app home](img/p1_2.png)    | ![music playing](img/p1_3.png) | ![music paused](img/p1_4.png) |
 
 
 
