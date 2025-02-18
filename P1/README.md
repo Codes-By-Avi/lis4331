@@ -36,15 +36,15 @@
 
 #### Skillsets:
 
-| *Skillset 7 - Measurement Conversion*:| |
+| *[Skillset 7 Code Link](https://bitbucket.org/avidoug/lis4331/src/master/Skillsets/ss7_measurement_conversion/Methods.java)*:| |
 | :-------------: | |
 | ![skillset7](img/ss7.png) |
 
-| *Skillset 8 - Triangle GUI*:|  |
+| *[Skillset 8 Code Link](https://bitbucket.org/avidoug/lis4331/src/master/Skillsets/ss8_distance_calculator_gui/DistCalc.java)*:|  |
 | :-------------: | :-------------: |
 |  ![skillset8](img/ss8_1.png) | ![skillset8](img/ss8_2.png) | 
 
-| *Skillset 9 - Multiple Selection List GUI*:      | 
+| *[Skillset 9 Code Link](https://bitbucket.org/avidoug/lis4331/src/master/Skillsets/ss9_multiple_selection_list_gui/MultipleSelectionFrame.java)*:      | 
 | :-------------: |
 |  ![skillset9](img/ss9_1.png) | 
 |  ![skillset9](img/ss9_2.png) | 
