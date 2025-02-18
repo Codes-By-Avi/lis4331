@@ -36,11 +36,11 @@
 
 #### Skillsets:
 
-| *[Skillset 7 Code Link](https://bitbucket.org/avidoug/lis4331/src/master/Skillsets/ss7_measurement_conversion/Methods.java)*:| |
+| *[Skillset 7 Code Link](https://bitbucket.org/avidoug/lis4331/src/master/Skillsets/ss7_measurement_conversion/Methods.java)*| 
 | :-------------: | |
 | ![skillset7](img/ss7.png) |
 
-| *[Skillset 8 Code Link](https://bitbucket.org/avidoug/lis4331/src/master/Skillsets/ss8_distance_calculator_gui/DistCalc.java)*:|  |
+| *[Skillset 8 Code Link](https://bitbucket.org/avidoug/lis4331/src/master/Skillsets/ss8_distance_calculator_gui/DistCalc.java)*|  |
 | :-------------: | :-------------: |
 |  ![skillset8](img/ss8_1.png) | ![skillset8](img/ss8_2.png) | 
 
