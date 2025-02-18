@@ -2,7 +2,7 @@
 
 ## Avionne Elyse Douglas
 
-### Assignment # Requirements:
+### Project #1 Requirements:
 
 *Sub-Heading:*
 
@@ -21,3 +21,16 @@
 
 
 #### Assignment Screenshots:
+
+
+
+
+#### Skillsets:
+
+| *Skillset 7 - Measurement Conversion*:| |
+| :-------------: | |
+| ![skillset7](img/ss7.png) |
+
+| *Skillset 8 - Triangle GUI*:|  |
+| :-------------: | :-------------: |
+|  ![skillset8](img/ss8_1.png) | ![skillset8](img/ss8_2.png) | 
