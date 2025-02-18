@@ -43,3 +43,9 @@
 | *Skillset 8 - Triangle GUI*:|  |
 | :-------------: | :-------------: |
 |  ![skillset8](img/ss8_1.png) | ![skillset8](img/ss8_2.png) | 
+
+| *Skillset 9 - Multiple Selection List GUI*:      | 
+| :-------------: |
+|  ![skillset9](img/ss9_1.png) | 
+|  ![skillset9](img/ss9_2.png) | 
+|  ![skillset9](img/ss9_3.png) | 
