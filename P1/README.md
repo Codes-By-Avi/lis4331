@@ -28,7 +28,7 @@
 
 #### Assignment Screenshots:
 
-| *My Music App Splash Screen*:      | *Music App Follow-Up Screen*:    | *Playing UI*:	| *Paused UI*:	|
+| *Music App Splash Screen*:      | *Music App Openning Screen*:    | *Playing UI*:	| *Paused UI*:	|
 | :------------- | :-----------: | :-----------: | :-----------: |
 |  ![music app splash screen](img/splash.png) | ![music app home](img/followup.png)    | ![music playing](img/playing.png) | ![music paused](img/pause.png) |
 
