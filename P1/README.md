@@ -1,4 +1,4 @@
-LIS4331 - Advanced Mobile Application Development
+# LIS4331 - Advanced Mobile Application Development
 
 ## Avionne Elyse Douglas
 

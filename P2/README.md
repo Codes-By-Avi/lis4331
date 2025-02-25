@@ -1,4 +1,4 @@
-# LIS3781 - Advanced Database Management
+# LIS4331 - Advanced Mobile Application Development
 
 ## Avionne Elyse Douglas
 
