@@ -36,8 +36,6 @@
 
 #### Skillsets:
 
-#### Skillsets:
-
 | *[Skillset 7 Code Link](https://bitbucket.org/avidoug/lis4331/src/master/Skillsets/ss7_measurement_conversion/Methods.java)*| |
 | :---- | ---- |
 | ![skillset7](img/ss7.png) |
