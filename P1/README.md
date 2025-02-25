@@ -30,7 +30,7 @@
 
 | *My Music App Splash Screen*:      | *Music App Follow-Up Screen*:    | *Playing UI*:	| *Paused UI*:	|
 | :------------- | :-----------: | :-----------: | :-----------: |
-|  ![music app splash screen](img/p1_1.png) | ![music app home](img/p1_2.png)    | ![music playing](img/p1_3.png) | ![music paused](img/p1_4.png) |
+|  ![music app splash screen](img/splash.png) | ![music app home](img/followup.png)    | ![music playing](img/playing.png) | ![music paused](img/pause.png) |
 
 
 
