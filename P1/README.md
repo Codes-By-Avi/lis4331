@@ -28,9 +28,13 @@
 
 #### Assignment Screenshots:
 
-| *Music App Splash Screen*:      | *Music App Openning Screen*:    | *Playing UI*:	| *Paused UI*:	|
-| :------------- | :-----------: | :-----------: | :-----------: |
-|  ![music app splash screen](img/splash.png) | ![music app home](img/followup.png)    | ![music playing](img/playing.png) | ![music paused](img/pause.png) |
+| *Music App Splash Screen*:      | *Music App Openning Screen*:    |
+| :------------- | :-----------: |
+|  ![music app splash screen](img/splash.png) | ![music app home](img/followup.png)    |
+
+| *Playing UI*:	| *Paused UI*:	|
+| :-----------: | :-----------: |
+| ![music playing](img/playing.png) | ![music paused](img/pause.png) |
 
 
 
