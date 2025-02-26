@@ -12,7 +12,7 @@
     - Inlcude artist names and media
     - Inlcude splash screen
 2. Chapter Questions
-3. Skill sets 7-9
+3. Skillsets 7-9
 
 
 #### README.md file should include the following items:
