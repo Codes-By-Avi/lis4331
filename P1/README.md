@@ -44,7 +44,7 @@
 | :---- | :---- |
 |  ![skillset8](img/ss8_1.png) | ![skillset8](img/ss8_2.png) | 
 
-| *[Skillset 9 Code Link](https://bitbucket.org/avidoug/lis4331/src/master/Skillsets/ss9_multiple_selection_list_gui/MultipleSelectionFrame.java)*:      | 
+| *[Skillset 9 Code Link](https://bitbucket.org/avidoug/lis4331/src/master/Skillsets/ss9_multiple_selection_list_gui/MultipleSelectionFrame.java)*      | 
 | :---- |
 |  ![skillset9](img/ss9_1.png) | 
 |  ![skillset9](img/ss9_2.png) | 
