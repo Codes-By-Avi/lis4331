@@ -21,7 +21,7 @@
 * Screenshots of running Android Studio - Music App
     - Splash screen
     - Follow-up screen
-    - Play and pause UI
+    - Play and pause UI's
 * Screenshots of skill sets 7-9
 
 
