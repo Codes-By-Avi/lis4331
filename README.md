@@ -31,6 +31,24 @@
     - Chapter Questions
 
 4. [A4 README.md](A4/README.md "My A4 README.md file")
+    - **Create Home Mortgage App:**
+  * Must use persistent data SharedPreferences
+  * Include appropriate images
+    * Create/display launcher icon
+    * Include splash screen
+  * Vertically and horizontally aligned
+
+- **Screenshots of app running:**
+  * Splash screen
+  * Main screen
+  * Invalid years (invalid data entry)
+  * Valid Data Entry
+  * Calculation
+
+- **Screenshots of skill sets 10-12**
+
+- **Chapter Questions**
+
     - Create Hpme Mortgage App:
 	* Must use persistent data SharedPreferences
 	* Include appropriate images
