@@ -38,7 +38,4 @@
 
 #### Skillsets:
 
-| *[Skillset 10 Code Link](https://bitbucket.org/avidoug/lis4331/src/master/Skillsets/ss10_)* | *[Skillset 11 Code Link](https://bitbucket.org/avidoug/lis4331/src/master/Skillsets/ss11_)* | *[Skillset 12 Code Link](https://bitbucket.org/avidoug/lis4331/src/master/Skillsets/ss12_* |
-| :-------------: | :-------------: | :-------------: |
-| ![skillset 10](img/ss10.png) | ![skillset 11](img/ss11.png) | ![skillset 12](img/ss12.png) |
 
