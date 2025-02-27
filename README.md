@@ -42,7 +42,7 @@
         * Main screen
         * Invalid years (invalid data entry)
         * Valid Data Entry
-	* Calculation 
+        * Calculation 
     - Screenshots of skill sets 10-12
     - Chapter Questions
    
