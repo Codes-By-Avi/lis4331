@@ -32,7 +32,7 @@
 
 
 | *Incorrect Years*: | *Valid Entry*:    | *Calculation*: |
-| :------------- | :-----------: | :-----------: | :-----------: |
+| :------------- | :-----------: | :-----------: |
 |  ![music app splash screen](img/p1_1.png) | ![music app home](img/p1_2.png)    | ![music playing](img/p1_3.png) |
 
 
