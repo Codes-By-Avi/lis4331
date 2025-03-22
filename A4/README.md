@@ -7,7 +7,6 @@
 *Three Parts:*
 
 1. Create Home Mortgage App
-    - Create/display launcher icon
     - Include splash screen
     - Include valid & invalid data entry screenshots
 2. Screenshot of skillsets 10,11,12
