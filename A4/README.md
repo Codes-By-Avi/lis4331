@@ -38,12 +38,12 @@
 
 #### Skillsets:
 
-| *Skillset 10:* |
+*Skillset 10:*
 ![Skillset 10](img/ss10.png)
 
-| *Skillset 11:* |
+*Skillset 11:*
 ![skillset 11](img/ss11.png)
 
-| *Skillset 12:* |
+*Skillset 12:* 
 ![skillset 12](img/ss12.png) 
 

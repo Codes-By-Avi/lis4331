@@ -47,8 +47,17 @@
     - Chapter Questions
    
 5. [A5 README.md](A5/README.md "My A5 README.md file")
-    - 
-    - 
+    - Create News Reader App on Android Studio
+        * Include scroll view
+        * Use your own RSS feed
+        * Create and display launcher icon image
+        * Include scroll view
+    - Screenshots of running Android Studio - News Reader App
+        * ItemsActivity
+        * ItemActivity
+        * Read More...
+    - Screenshots of skillsets 13-15
+    - Chapter 9 & 10 Questions 
 
 6. [P1 README.md](P1/README.md "My P1 README.md file")
      - Create a Music App on Android Studio
