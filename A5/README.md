@@ -34,15 +34,16 @@
 
 #### Skillsets:
 
-|Skillset 13: Read/Write Program|Filewrite txt file|
-|:---|:--|
-|![Read Write](img/ss13.png "Travel Time")|![txt file](img/ss13-1.png "filewrite txt file")|
+| Skillset 13: Read/Write Program | Filewrite txt file |
+|:---:|:---:|
+| ![Read Write](img/ss13.png "Travel Time") | ![txt file](img/ss13-1.png "filewrite txt file") |
 
-|Skillset 14: Simple Interest Calculator|
-|:--:|
-|![interest calc](img/ss14.png "Product class")|
+| Skillset 14: Simple Interest Calculator |
+|:---:|
+| ![interest calc](img/ss14.png "Product class") |
 
-|Skillset 15: Array Demo Using Methods|
-|:--:|
-|![demo](img/ss15.png "Book Inherits")|
+| Skillset 15: Array Demo Using Methods |
+|:---:|
+| ![demo](img/ss15.png "Book Inherits") |
+
 
