@@ -27,7 +27,7 @@
 
 #### Assignment Screenshots:
 
-| *Items Activity:* | *Item Activity:*| *Read More...:*|
+| *Items Activity* | *Item Activity*| *Read More...*|
 | :-----------: | :-----------: | :-----------: |
 | ![rss main](img/rr1.png) |    ![rss item](img/rr2.png)    | ![rss more](img/rr3.png) |
 
