@@ -29,7 +29,7 @@
 
 | *Items Activity:* | *Item Activity:*| *Read More...:*|
 | :-----------: | :-----------: | :-----------: |
-| ![rss main](img/1.png) |    ![rss item](img/2.png)    | ![rss more](img/3.png) |
+| ![rss main](img/rr1.png) |    ![rss item](img/rr2.png)    | ![rss more](img/rr3.png) |
 
 
 #### Skillsets:
