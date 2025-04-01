@@ -72,6 +72,13 @@
     - Chapters 7 & 8 Questions
 
 7. [P2 README.md](P2/README.md "My P2 README.md file")
-    - 
-    - 
-
+     - Create My Users App
+        * Use SQLite Database
+        * Include splash screen
+    - Screenshots of My Users App
+        * Splash screen
+        * Add user
+        * Update User
+        * View users
+        * Delete user
+    - Chapter Questions
