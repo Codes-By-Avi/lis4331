@@ -26,11 +26,11 @@
 
 #### Assignment Screenshots:
 
-| *Splash Screen:* | *Add User:* | *User Added (Toast Notification):* |*Update User:* |
-| :-----------: | :-----------: | :-----------: | :-----------: |
-| ![Splash Screen](img/splash.png) | ![Adding User](img/add.png)| ![User Added Notification](img/add2.png) | ![Updating User](img/update.png) |
+| *Splash Screen:* | *Add User:* | *Update User:* |
+| :-----------: | :-----------: | :-----------: | 
+| ![Splash Screen](img/splash.png) | ![Adding User](img/add.png)| ![Updating User](img/update.png) |
 
-| *User Updated (Toast Notification):* | *View Users:* | *Delete User:* | *User Deleted (Toast Notification):* |
-| :-----------: | :-----------: | :-----------: | :-----------: |
-| ![User Updated Notification](img/update2.png)| ![Viewing Users](img/view.png) | ![Deleting User](img/delete.png)| ![User Deleted Notification](img/delete2.png) |
+| *View Users:* | *Delete User:* | 
+| :-----------: | :-----------: | 
+| ![Viewing Users](img/view.png) | ![Deleting User](img/delete.png)| 
 
