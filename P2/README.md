@@ -32,5 +32,5 @@
 
 | *View Users:* | *Delete User:* | 
 | :-----------: | :-----------: | 
-| ![Viewing Users](img/view.png) | 
+| ![Viewing Users](img/view.png) | ![Deleting User](img/delete.png)|  
 
