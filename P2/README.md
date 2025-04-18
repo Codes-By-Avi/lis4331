@@ -30,7 +30,7 @@
 | :-----------: | :-----------: | :-----------: | 
 | ![Splash Screen](img/splash.png) | ![Adding User](img/add.png)| ![Updating User](img/update.png) |
 
-| *View Users:* | *Delete User:* | 
-| :-----------: | :-----------: | 
-| ![Viewing Users](img/view.png) | ![Deleting User](img/delete.png)| 
+| *View Users:* | *Delete User:* | *My Users Gif* |
+| :-----------: | :-----------: | :-----------: |
+| ![Viewing Users](img/view.png) | ![Deleting User](img/delete.png)| ![Gif app](img/myuser.gif)| 
 
